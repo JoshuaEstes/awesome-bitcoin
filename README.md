@@ -63,3 +63,4 @@ News outlets for Bitcoin related products and services.
 # Payment Processors
 Stuff that helps you process payments using bitcoins.
 * [BitPay](https://bitpay.com)
+- [BitcoinCompanies](https://bitcoincompanies.co/) - Corporate Bitcoin treasury map and leaderboard (claimed vs verified).
